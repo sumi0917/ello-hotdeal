@@ -25,7 +25,9 @@ git push origin main:gh-pages
 | 6호 초2 1학기 수학 예습 (무료) | https://sumi0917.github.io/ello-hotdeal/go/math2-pre.html | `og/math2-pre.png` |
 | 7호 1학년 수학 총정리 30일 챌린지 (2,900원) | https://sumi0917.github.io/ello-hotdeal/go/math30.html | `og/math30.png` |
 | 8호 초등 2학년 수학 1년 총정리 (80쪽·2,900원) | https://sumi0917.github.io/ello-hotdeal/go/math2-year.html | `og/math2-year.png` |
+| 9호 초1~2 겨울방학 받아쓰기·독서록·그림일기 세트 (무료 맛보기 6쪽·전체 32쪽) | https://sumi0917.github.io/ello-hotdeal/go/korean-winter.html | `og/korean-winter.png` |
 
 - 8호는 1~7호와 달리 이동 위치가 `https://litt.ly/ello`가 아니라 초2 블럭 판매 페이지 `https://litt.ly/ello/sale/esdKvdP` 입니다.
+- 9호도 판매 페이지 `https://litt.ly/ello/sale/5DNpScs` 로 이동하며, 표지(1080 정사각)를 1200×630으로 다시 배치한 전용 이미지라 `make-go-links.py` 목록에는 넣지 않았습니다(재생성해도 이 파일은 그대로 둡니다).
 - `go/*.html`·`og/*` 를 다시 만들려면 리포 루트에서 `python3 make-go-links.py` (하나만: `python3 make-go-links.py --only math2-year`)
 - `deploy.sh`는 `go/`·`og/` 를 지우지 않으며, 배포 전후에 내용이 같은지 확인하고 다르면 중단합니다.
